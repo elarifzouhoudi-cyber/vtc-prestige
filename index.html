@@ -242,10 +242,19 @@
     }
 
     .hero-eyebrow {
-      font-size: .7rem;
-      letter-spacing: .35em;
+      display: inline-block;
+      font-size: .85rem;
+      font-weight: 600;
+      letter-spacing: .25em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: var(--white);
+      background: rgba(5,10,20,.55);
+      border: 1px solid rgba(255,255,255,.25);
+      padding: .6rem 1.4rem;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      text-shadow: 0 1px 8px rgba(0,0,0,.6);
       margin-bottom: 1.4rem;
       opacity: 0;
       transform: translateY(20px);
@@ -1287,6 +1296,9 @@
       50%      { box-shadow: 0 0 0 12px rgba(255,255,255,0); }
     }
     .zone-dist.price { color: var(--accent); font-weight: 600; }
+    @media (max-width: 600px) {
+      .hero-eyebrow { font-size: .68rem; letter-spacing: .14em; padding: .5rem 1rem; }
+    }
   </style>
 </head>
 <body>
@@ -1342,7 +1354,7 @@
       <div class="hero-orb hero-orb-2"></div>
       <canvas class="hero-particles" id="particlesCanvas"></canvas>
       <div class="hero-content">
-        <p class="hero-eyebrow glitch" data-text="Chauffeur VTC à Marseille — 7j/7 · 24h/24">Chauffeur VTC à Marseille — 7j/7 · 24h/24</p>
+        <p class="hero-eyebrow" data-text="Chauffeur VTC à Marseille — 7j/7 · 24h/24">Chauffeur VTC à Marseille — 7j/7 · 24h/24</p>
         <h1 class="hero-title shimmer-text">Votre chauffeur VTC<br/>à <em>Marseille</em></h1>
         <p class="hero-sub">Ponctuel, discret et expérimenté : je privilégie le confort, la sécurité et la satisfaction de chaque client. Transferts aéroport et gare partout en France.</p>
         <div class="hero-cta">
