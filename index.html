@@ -1278,13 +1278,13 @@
       0%, 100% { transform: translateY(0) scale(1); }
       50% { transform: translateY(-30px) scale(1.05); }
     }
-    /* ─── ACCENT ORANGE DORÉ (règle 60/30/10) : boutons de réservation + prix ─── */
-    :root { --accent: #f59e0b; --accent-light: #fbbf24; }
+    /* ─── ACCENT BLANC (règle 60/30/10) : boutons de réservation + prix ─── */
+    :root { --accent: #ffffff; --accent-light: #dbeafe; }
     .btn-whatsapp, .form-submit { background: var(--accent); color: var(--bg-deep); animation-name: accentGlow; }
-    .btn-whatsapp:hover, .form-submit:hover { background: var(--accent-light); box-shadow: 0 12px 40px rgba(245,158,11,.4); }
+    .btn-whatsapp:hover, .form-submit:hover { background: var(--accent-light); box-shadow: 0 12px 40px rgba(255,255,255,.25); }
     @keyframes accentGlow {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(245,158,11,.5); }
-      50%      { box-shadow: 0 0 0 12px rgba(245,158,11,0); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,.35); }
+      50%      { box-shadow: 0 0 0 12px rgba(255,255,255,0); }
     }
     .zone-dist.price { color: var(--accent); font-weight: 600; }
   </style>
