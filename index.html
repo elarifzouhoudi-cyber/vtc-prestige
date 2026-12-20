@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PrestigeRide — Chauffeur VTC de Luxe</title>
+  <title>Taxi Marseille Alternatif — Chauffeur VTC à Marseille 7j/7 24h/24</title>
+  <meta name="description" content="Chauffeur VTC à Marseille en Tesla Model 3 : transferts aéroport et gare, longue distance, mise à disposition, événements. Disponible 7j/7 et 24h/24. Réservation au 06 58 50 04 39." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -12,13 +13,13 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg-deep:    #060608;
-      --bg-dark:    #0e0e12;
-      --bg-card:    #13131a;
-      --bg-card2:   #1a1a24;
-      --gold:       #c9a84c;
-      --gold-light: #e8d5a0;
-      --gold-dim:   #7a5f28;
+      --bg-deep:    #050a14;
+      --bg-dark:    #0a1222;
+      --bg-card:    #0f1a2e;
+      --bg-card2:   #15223a;
+      --gold:       #3b82f6;
+      --gold-light: #bfdbfe;
+      --gold-dim:   #1e40af;
       --white:      #ffffff;
       --gray-1:     #e0e0e0;
       --gray-2:     #a0a0a8;
@@ -59,7 +60,7 @@
       background: rgba(6,6,8,.92);
       backdrop-filter: blur(16px);
       padding: 1rem 3rem;
-      border-bottom: 1px solid rgba(201,168,76,.12);
+      border-bottom: 1px solid rgba(59,130,246,.12);
     }
 
     .nav-logo {
@@ -216,8 +217,8 @@
         -55deg,
         transparent,
         transparent 60px,
-        rgba(201,168,76,.018) 60px,
-        rgba(201,168,76,.018) 61px
+        rgba(59,130,246,.018) 60px,
+        rgba(59,130,246,.018) 61px
       );
       animation: shiftLines 18s linear infinite;
     }
@@ -309,7 +310,7 @@
     .btn-primary:hover {
       background: var(--gold-light);
       transform: translateY(-2px);
-      box-shadow: 0 12px 40px rgba(201,168,76,.35);
+      box-shadow: 0 12px 40px rgba(59,130,246,.35);
     }
 
     .btn-outline {
@@ -362,7 +363,7 @@
     .btn-whatsapp:hover {
       background: var(--gold-light);
       transform: translateY(-2px);
-      box-shadow: 0 12px 40px rgba(201,168,76,.5);
+      box-shadow: 0 12px 40px rgba(59,130,246,.5);
       animation-play-state: paused;
     }
     .btn-whatsapp-lg {
@@ -371,8 +372,8 @@
     }
     .btn-whatsapp-lg svg { width: 20px; height: 20px; }
     @keyframes whatsappGlow {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,.55); }
-      50%      { box-shadow: 0 0 0 12px rgba(201,168,76,0); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(59,130,246,.55); }
+      50%      { box-shadow: 0 0 0 12px rgba(59,130,246,0); }
     }
     @keyframes whatsappRing {
       0%, 8%, 100% { transform: rotate(0deg); }
@@ -498,8 +499,8 @@
     /* ─── STATS BAR ─────────────────────────────────────── */
     .stats-bar {
       background: var(--bg-card);
-      border-top: 1px solid rgba(201,168,76,.1);
-      border-bottom: 1px solid rgba(201,168,76,.1);
+      border-top: 1px solid rgba(59,130,246,.1);
+      border-bottom: 1px solid rgba(59,130,246,.1);
       padding: 3rem 2rem;
     }
     .stats-inner {
@@ -530,7 +531,7 @@
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 1.5px;
       margin-top: 4rem;
-      background: rgba(201,168,76,.08);
+      background: rgba(59,130,246,.08);
     }
     .service-card {
       background: var(--bg-dark);
@@ -554,14 +555,14 @@
 
     .service-icon {
       width: 52px; height: 52px;
-      border: 1px solid rgba(201,168,76,.3);
+      border: 1px solid rgba(59,130,246,.3);
       display: flex; align-items: center; justify-content: center;
       margin-bottom: 1.8rem;
       transition: border-color var(--transition), background var(--transition);
     }
     .service-card:hover .service-icon {
       border-color: var(--gold);
-      background: rgba(201,168,76,.07);
+      background: rgba(59,130,246,.07);
     }
     .service-icon svg { width: 22px; height: 22px; stroke: var(--gold); fill: none; stroke-width: 1.5; }
 
@@ -581,7 +582,7 @@
       top: 2rem; right: 2rem;
       font-family: var(--font-serif);
       font-size: 4rem;
-      color: rgba(201,168,76,.06);
+      color: rgba(59,130,246,.06);
       font-weight: 700;
       line-height: 1;
       pointer-events: none;
@@ -596,12 +597,12 @@
     }
     .fleet-card {
       background: var(--bg-card);
-      border: 1px solid rgba(201,168,76,.08);
+      border: 1px solid rgba(59,130,246,.08);
       overflow: hidden;
       transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
     }
     .fleet-card:hover {
-      border-color: rgba(201,168,76,.3);
+      border-color: rgba(59,130,246,.3);
       transform: translateY(-6px);
       box-shadow: 0 24px 60px rgba(0,0,0,.6);
     }
@@ -635,7 +636,7 @@
       width: 30px; height: 30px;
       border-radius: 50%;
       background: rgba(6,6,8,.55);
-      border: 1px solid rgba(201,168,76,.4);
+      border: 1px solid rgba(59,130,246,.4);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -676,7 +677,7 @@
       letter-spacing: .2em;
       text-transform: uppercase;
       color: var(--gold);
-      border: 1px solid rgba(201,168,76,.3);
+      border: 1px solid rgba(59,130,246,.3);
       padding: .25rem .7rem;
       margin-bottom: 1rem;
     }
@@ -734,7 +735,7 @@
       inset: -16px -16px auto auto;
       width: 60%;
       aspect-ratio: 1;
-      border: 1px solid rgba(201,168,76,.2);
+      border: 1px solid rgba(59,130,246,.2);
       pointer-events: none;
     }
     .about-img-accent {
@@ -742,7 +743,7 @@
       bottom: -16px; left: -16px;
       width: 40%;
       height: 30%;
-      background: rgba(201,168,76,.06);
+      background: rgba(59,130,246,.06);
       pointer-events: none;
     }
     .about-text p {
@@ -776,8 +777,8 @@
     /* ─── TESTIMONIALS ──────────────────────────────────── */
     .testimonials {
       background: var(--bg-card);
-      border-top: 1px solid rgba(201,168,76,.06);
-      border-bottom: 1px solid rgba(201,168,76,.06);
+      border-top: 1px solid rgba(59,130,246,.06);
+      border-bottom: 1px solid rgba(59,130,246,.06);
     }
     .testimonials-grid {
       display: grid;
@@ -818,7 +819,7 @@
       width: 42px; height: 42px;
       border-radius: 50%;
       background: var(--bg-card2);
-      border: 1px solid rgba(201,168,76,.2);
+      border: 1px solid rgba(59,130,246,.2);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -834,6 +835,31 @@
       font-size: .75rem;
       color: var(--gray-3);
     }
+
+    /* ─── FORMULAIRE DE RÉSERVATION ───────────────────────── */
+    .form-card { background: var(--bg-card); border: 1px solid rgba(59,130,246,.15); padding: 3rem; max-width: 760px; margin: 4rem auto 0; }
+    .form-title { font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: .6rem; }
+    .form-intro { color: var(--gray-2); font-size: .88rem; line-height: 1.7; margin-bottom: 2rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-group { display: flex; flex-direction: column; gap: .5rem; margin-bottom: 1.2rem; }
+    .form-group label { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gray-2); }
+    .form-group input, .form-group select, .form-group textarea {
+      background: var(--bg-card2); border: 1px solid rgba(255,255,255,.08); color: var(--white);
+      padding: .85rem 1rem; font-family: var(--font-sans); font-size: .9rem; font-weight: 300;
+      outline: none; transition: border-color var(--transition); width: 100%; -webkit-appearance: none; color-scheme: dark;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--gold); }
+    .form-group select { cursor: pointer; }
+    .form-group select option { background: var(--bg-dark); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-submit {
+      width: 100%; background: var(--gold); color: var(--white); border: none; padding: 1.1rem;
+      font-family: var(--font-sans); font-size: .82rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
+      cursor: pointer; transition: background var(--transition), transform var(--transition), box-shadow var(--transition); margin-top: .5rem;
+    }
+    .form-submit:hover { background: #2563eb; transform: translateY(-1px); box-shadow: 0 8px 30px rgba(59,130,246,.3); }
+    .form-note { font-size: .75rem; color: var(--gray-3); text-align: center; margin-top: 1rem; }
+    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .form-card { padding: 1.8rem 1.2rem; } }
 
     /* ─── CONTACT ─────────────────────────────────────────── */
     .contact-grid {
@@ -854,7 +880,7 @@
     }
     .contact-icon {
       width: 44px; height: 44px;
-      border: 1px solid rgba(201,168,76,.25);
+      border: 1px solid rgba(59,130,246,.25);
       flex-shrink: 0;
       display: flex;
       align-items: center;
@@ -875,9 +901,9 @@
 
     /* ─── CTA BAND ───────────────────────────────────────── */
     .cta-band {
-      background: linear-gradient(135deg, var(--bg-card) 0%, rgba(201,168,76,.04) 100%);
-      border-top: 1px solid rgba(201,168,76,.12);
-      border-bottom: 1px solid rgba(201,168,76,.12);
+      background: linear-gradient(135deg, var(--bg-card) 0%, rgba(59,130,246,.04) 100%);
+      border-top: 1px solid rgba(59,130,246,.12);
+      border-bottom: 1px solid rgba(59,130,246,.12);
       padding: 6rem 2rem;
       text-align: center;
     }
@@ -1054,7 +1080,7 @@
       padding: 2rem;
       overflow: hidden;
       background: var(--bg-card);
-      border-top: 1px solid rgba(201,168,76,.06);
+      border-top: 1px solid rgba(59,130,246,.06);
     }
     .luxury-band-inner {
       display: flex;
@@ -1112,13 +1138,13 @@
       opacity: 0;
     }
     .glitch::before {
-      color: #c9a84c;
+      color: #3b82f6;
       animation: glitch1 6s infinite;
       clip-path: polygon(0 30%, 100% 30%, 100% 55%, 0 55%);
       transform: translateX(-2px);
     }
     .glitch::after {
-      color: #e8d5a0;
+      color: #bfdbfe;
       animation: glitch2 6s infinite;
       clip-path: polygon(0 60%, 100% 60%, 100% 80%, 0 80%);
       transform: translateX(2px);
@@ -1163,7 +1189,7 @@
     .fleet-card .fleet-shimmer {
       position: absolute;
       inset: 0;
-      background: linear-gradient(135deg, rgba(255,255,255,0) 30%, rgba(201,168,76,.12) 50%, rgba(255,255,255,0) 70%);
+      background: linear-gradient(135deg, rgba(255,255,255,0) 30%, rgba(59,130,246,.12) 50%, rgba(255,255,255,0) 70%);
       opacity: 0;
       transition: opacity .4s;
       pointer-events: none;
@@ -1175,7 +1201,7 @@
       position: fixed;
       width: 320px; height: 320px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(201,168,76,.06) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(59,130,246,.06) 0%, transparent 70%);
       pointer-events: none;
       z-index: 9998;
       transform: translate(-50%, -50%);
@@ -1188,13 +1214,13 @@
       text-align: center;
       padding: 5rem 2rem 3rem;
       background: linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-card) 100%);
-      border-bottom: 1px solid rgba(201,168,76,.08);
+      border-bottom: 1px solid rgba(59,130,246,.08);
     }
     .zones-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
       gap: 1px;
-      background: rgba(201,168,76,.07);
+      background: rgba(59,130,246,.07);
       margin-top: 3rem;
     }
     .zone-card {
@@ -1209,7 +1235,7 @@
     .zone-card:hover { background: var(--bg-card); }
     .zone-card-icon {
       width: 36px; height: 36px;
-      border: 1px solid rgba(201,168,76,.2);
+      border: 1px solid rgba(59,130,246,.2);
       display: flex; align-items: center; justify-content: center;
       margin-bottom: .5rem;
     }
@@ -1239,13 +1265,13 @@
     .hero-orb-1 {
       width: 500px; height: 500px;
       bottom: -200px; right: -150px;
-      background: radial-gradient(circle, rgba(201,168,76,.06) 0%, transparent 65%);
+      background: radial-gradient(circle, rgba(59,130,246,.06) 0%, transparent 65%);
       animation: orbFloat 12s ease-in-out infinite;
     }
     .hero-orb-2 {
       width: 300px; height: 300px;
       top: 10%; left: 5%;
-      background: radial-gradient(circle, rgba(201,168,76,.04) 0%, transparent 65%);
+      background: radial-gradient(circle, rgba(59,130,246,.04) 0%, transparent 65%);
       animation: orbFloat 9s ease-in-out infinite reverse;
     }
     @keyframes orbFloat {
@@ -1259,7 +1285,7 @@
   <div id="cursor-spotlight"></div>
 
   <!-- ══════════════════ WHATSAPP FLOTTANT ══════════════════ -->
-  <a href="tel:+33658500439" class="whatsapp-float" aria-label="Appeler sur WhatsApp">
+  <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Écrire sur WhatsApp">
     <svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>
   </a>
 
@@ -1269,7 +1295,7 @@
       <div class="nav-logo-icon">
         <svg viewBox="0 0 16 16"><path d="M8 2L2 6v8h4v-4h4v4h4V6z"/></svg>
       </div>
-      Prestige<span>Ride</span>
+      Taxi Marseille<span> Alternatif</span>
     </a>
     <button class="burger" id="burgerBtn" aria-label="Menu" onclick="toggleMenu()">
       <span></span><span></span><span></span>
@@ -1283,14 +1309,17 @@
       <li><a href="#" onclick="showPage('apropos')"   class="menu-link" data-page="apropos">À Propos</a></li>
       <li><a href="#" onclick="showPage('services')"  class="menu-link" data-page="services">Services</a></li>
       <li><a href="#" onclick="showPage('flotte')"    class="menu-link" data-page="flotte">Flotte</a></li>
-      <li><a href="tel:+33658500439" class="menu-link">Réserver sur WhatsApp</a></li>
+      <li><a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="menu-link">Réserver sur WhatsApp</a></li>
+<li><a href="#" onclick="showPage('aeroport')" class="menu-link" data-page="aeroport">Transfert Aéroport</a></li>
+      <li><a href="#" onclick="showPage('gare')" class="menu-link" data-page="gare">Gare Saint-Charles</a></li>
+      <li><a href="#" onclick="showPage('tarifs')" class="menu-link" data-page="tarifs">Tarifs</a></li>
+      <li><a href="#" onclick="showPage('contact');setTimeout(()=>document.getElementById('reservation').scrollIntoView({behavior:'smooth'}),400)" class="menu-link">Réservation en ligne</a></li>
       <li><a href="#" onclick="showPage('contact')"   class="menu-link" data-page="contact">Contact</a></li>
       <li><a href="#" onclick="showPage('zones')"    class="menu-link" data-page="zones">Zones Desservies</a></li>
     </ul>
     <div class="menu-footer">
       <a href="tel:+33658500439">06 58 50 04 39</a>
-      <a href="#">Instagram</a>
-      <a href="#">Mentions légales</a>
+            <a href="#" onclick="showPage('mentions')">Mentions légales</a>
     </div>
   </div>
 
@@ -1304,11 +1333,11 @@
       <div class="hero-orb hero-orb-2"></div>
       <canvas class="hero-particles" id="particlesCanvas"></canvas>
       <div class="hero-content">
-        <p class="hero-eyebrow glitch" data-text="Chauffeur Privé — VTC de Prestige">Chauffeur Privé — VTC de Prestige</p>
-        <h1 class="hero-title shimmer-text">L'élégance au service<br/>de votre <em>trajet</em></h1>
-        <p class="hero-sub">Une expérience de transport haut de gamme, alliant confort absolu, ponctualité irréprochable et discrétion totale.</p>
+        <p class="hero-eyebrow glitch" data-text="Chauffeur VTC à Marseille — 7j/7 · 24h/24">Chauffeur VTC à Marseille — 7j/7 · 24h/24</p>
+        <h1 class="hero-title shimmer-text">Votre chauffeur VTC<br/>à <em>Marseille</em></h1>
+        <p class="hero-sub">Ponctuel, discret et expérimenté : je privilégie le confort, la sécurité et la satisfaction de chaque client. Transferts aéroport et gare partout en France.</p>
         <div class="hero-cta">
-          <a href="tel:+33658500439" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+          <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
         </div>
       </div>
       <div class="hero-location">
@@ -1335,7 +1364,9 @@
         <span>Cannes</span><span class="dot">◆</span>
         <span>Saint-Tropez</span><span class="dot">◆</span>
         <span>Monaco</span><span class="dot">◆</span>
-        <span>Disponible 24h/24</span><span class="dot">◆</span>
+        <span>Gare Saint-Charles</span><span class="dot">◆</span>
+<span>Tous les aéroports de France</span><span class="dot">◆</span>
+<span>Disponible 7j/7 · 24h/24</span><span class="dot">◆</span>
         <span>Marseille</span><span class="dot">◆</span>
         <span>Aix-en-Provence</span><span class="dot">◆</span>
         <span>Toulon</span><span class="dot">◆</span>
@@ -1347,7 +1378,9 @@
         <span>Cannes</span><span class="dot">◆</span>
         <span>Saint-Tropez</span><span class="dot">◆</span>
         <span>Monaco</span><span class="dot">◆</span>
-        <span>Disponible 24h/24</span><span class="dot">◆</span>
+        <span>Gare Saint-Charles</span><span class="dot">◆</span>
+<span>Tous les aéroports de France</span><span class="dot">◆</span>
+<span>Disponible 7j/7 · 24h/24</span><span class="dot">◆</span>
       </div>
     </div>
 
@@ -1355,20 +1388,20 @@
     <div class="stats-bar">
       <div class="stats-inner">
         <div class="stat-item reveal">
-          <div class="stat-number" data-target="2400">0</div>
-          <div class="stat-label">Trajets effectués</div>
+          <div class="stat-number" data-target="6">0</div>
+          <div class="stat-label">Années d'expérience</div>
         </div>
         <div class="stat-item reveal d1">
-          <div class="stat-number" data-target="98">0</div>
-          <div class="stat-label">% satisfaction client</div>
+          <div class="stat-number" data-target="7">0</div>
+          <div class="stat-label">Jours sur 7</div>
         </div>
         <div class="stat-item reveal d2">
-          <div class="stat-number" data-target="8">0</div>
-          <div class="stat-label">Années d'expérience</div>
+          <div class="stat-number" data-target="4">0</div>
+          <div class="stat-label">Passagers max.</div>
         </div>
         <div class="stat-item reveal d3">
           <div class="stat-number" data-target="24">0</div>
-          <div class="stat-label">Disponibilité / 7j</div>
+          <div class="stat-label">Disponibilité / 24h</div>
         </div>
       </div>
     </div>
@@ -1387,7 +1420,7 @@
               <svg viewBox="0 0 24 24"><path d="M3 17h18M5 17l1-5h12l1 5M8 12l1-4h6l1 4"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg>
             </div>
             <h3 class="service-title">Transfert Aéroport</h3>
-            <p class="service-desc">Prise en charge et dépose — Marseille-Provence, Nice, Toulon, Lyon. Suivi des vols en temps réel.</p>
+            <p class="service-desc">Tous les aéroports et toutes les gares de France. Accueil avec pancarte et aide aux bagages.</p>
           </div>
           <div class="service-card reveal d2">
             <span class="service-num">02</span>
@@ -1395,7 +1428,7 @@
               <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
             </div>
             <h3 class="service-title">Voyages d'Affaires</h3>
-            <p class="service-desc">Discrétion, ponctualité et WiFi embarqué pour vos déplacements professionnels les plus exigeants.</p>
+            <p class="service-desc">Discrétion, ponctualité et Wi-Fi à bord pour les entreprises, hôtels et agences de voyage.</p>
           </div>
           <div class="service-card reveal d3">
             <span class="service-num">03</span>
@@ -1409,44 +1442,26 @@
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
+    <!-- POURQUOI NOUS CHOISIR -->
     <section class="section testimonials">
       <div class="section-inner">
-        <div class="section-label reveal">Témoignages</div>
-        <h2 class="section-title reveal d1">Ce que disent<br/>nos <em>clients</em></h2>
+        <div class="section-label reveal">Pourquoi nous choisir</div>
+        <h2 class="section-title reveal d1">Un service <em>sérieux</em><br/>et accessible</h2>
         <div class="testimonials-grid">
           <div class="testimonial-card reveal d1">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"Une expérience absolument irréprochable. Chauffeur ponctuel, véhicule d'une propreté remarquable. Je recommande sans hésitation."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">S</div>
-              <div>
-                <div class="testimonial-name">Sophie M.</div>
-                <div class="testimonial-title">Directrice Commerciale</div>
-              </div>
-            </div>
+            <div class="testimonial-stars">◆</div>
+            <div class="testimonial-name" style="margin-bottom:.6rem">Ponctualité et sécurité</div>
+            <p class="testimonial-text">6 ans d'expérience comme chauffeur VTC à Marseille. Réservation possible jusqu'à 30 minutes avant le départ.</p>
           </div>
           <div class="testimonial-card reveal d2">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"Le service parfait pour mes déplacements professionnels. Discrétion et élégance au rendez-vous à chaque fois."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">A</div>
-              <div>
-                <div class="testimonial-name">Alexandre P.</div>
-                <div class="testimonial-title">Chef d'Entreprise</div>
-              </div>
-            </div>
+            <div class="testimonial-stars">◆</div>
+            <div class="testimonial-name" style="margin-bottom:.6rem">Confort à bord</div>
+            <p class="testimonial-text">Tesla Model 3 noire, eau offerte, Wi-Fi, chargeurs de téléphone et siège bébé ou rehausseur sur demande.</p>
           </div>
           <div class="testimonial-card reveal d3">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"Merci pour notre mariage ! Le chauffeur était impeccable, la Tesla magnifique. Un souvenir mémorable."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">L</div>
-              <div>
-                <div class="testimonial-name">Laura & Théo</div>
-                <div class="testimonial-title">Mariage en Île-de-France</div>
-              </div>
-            </div>
+            <div class="testimonial-stars">◆</div>
+            <div class="testimonial-name" style="margin-bottom:.6rem">Paiement simple</div>
+            <p class="testimonial-text">Espèces, carte bancaire, virement ou paiement en ligne. Chauffeur francophone et arabophone, notions d'anglais.</p>
           </div>
         </div>
       </div>
@@ -1455,9 +1470,9 @@
     <!-- CTA BAND -->
     <section class="cta-band">
       <div class="section-label reveal">Réservation</div>
-      <h2 class="reveal d1">Prêt à vivre une expérience<br/>de transport <em>hors du commun ?</em></h2>
+      <h2 class="reveal d1">Besoin d'un chauffeur ?<br/><em>Réservez en quelques secondes</em></h2>
       <div class="reveal d2" style="display:flex;justify-content:center">
-        <a href="tel:+33658500439" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+        <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
       </div>
     </section>
 
@@ -1469,9 +1484,9 @@
               <div class="nav-logo-icon">
                 <svg viewBox="0 0 16 16"><path d="M8 2L2 6v8h4v-4h4v4h4V6z"/></svg>
               </div>
-              Prestige<span>Ride</span>
+              Taxi Marseille<span> Alternatif</span>
             </a>
-            <p>Chauffeur privé VTC de luxe basé à Marseille, disponible 7j/7 et 24h/24. Aix, Toulon, Cassis, Avignon, Nice et toute la PACA.</p>
+            <p>Chauffeur VTC basé à Marseille (13), disponible 7j/7 et 24h/24. Transferts vers tous les aéroports et toutes les gares de France.</p>
           </div>
           <div class="footer-col">
             <div class="footer-col-title">Navigation</div>
@@ -1485,23 +1500,24 @@
           <div class="footer-col">
             <div class="footer-col-title">Services</div>
             <ul>
-              <li><a href="#">Transfert Aéroport</a></li>
-              <li><a href="#">Voyages Affaires</a></li>
-              <li><a href="#">Mise à Disposition</a></li>
+              <li><a href="#" onclick="showPage('aeroport')">Transfert aéroport</a></li>
+              <li><a href="#" onclick="showPage('gare')">Gare Saint-Charles</a></li>
+              <li><a href="#" onclick="showPage('services')">Longue distance</a></li>
+              <li><a href="#" onclick="showPage('tarifs')">Tarifs</a></li>
             </ul>
           </div>
           <div class="footer-col">
             <div class="footer-col-title">Contact</div>
             <ul>
               <li><a href="tel:+33658500439">06 58 50 04 39</a></li>
-              <li><a href="#">Marseille & région PACA</a></li>
-              <li><a href="tel:+33658500439">Réserver sur WhatsApp</a></li>
+              <li><a href="#" onclick="showPage('zones')">1 rue des Frégates, 13015 Marseille</a></li>
+              <li><a href="https://wa.me/33658500439" target="_blank" rel="noopener">Réserver sur WhatsApp</a></li>
             </ul>
           </div>
         </div>
         <div class="footer-bottom">
-          <p class="footer-copy">© 2025 <span>PrestigeRide</span>. Tous droits réservés.</p>
-          <p class="footer-copy"><a href="#" style="color:var(--gray-3);text-decoration:none">Mentions légales</a> — <a href="#" style="color:var(--gray-3);text-decoration:none">CGV</a></p>
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
+          <p class="footer-copy"><a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
         </div>
       </div>
     </footer>
@@ -1516,23 +1532,23 @@
           <div class="about-img-wrap reveal-left">
             <img
               class="about-img"
-              src="https://source.unsplash.com/800x1000/?chauffeur,luxury,car,black"
-              alt="Chauffeur VTC"
+              src="img/tesla-model-3-interieur.jpg"
+              alt="Intérieur de la Tesla Model 3 de Taxi Marseille Alternatif"
             />
             <div class="about-img-frame"></div>
             <div class="about-img-accent"></div>
           </div>
           <div class="about-text reveal-right">
-            <div class="section-label">Notre Histoire</div>
-            <h2 class="section-title" style="max-width:100%">Plus qu'un trajet,<br/>une <em>philosophie</em></h2>
+            <div class="section-label">Qui sommes-nous</div>
+            <h2 class="section-title" style="max-width:100%">Votre chauffeur<br/>à <em>Marseille</em></h2>
             <div class="gold-line"></div>
-            <p>PrestigeRide est né d'une conviction simple : chaque déplacement mérite d'être une expérience à part entière. Fondée par un chauffeur passionné doté de plus de 8 ans d'expérience, notre société s'est construite sur des valeurs d'excellence et de service personnalisé.</p>
-            <p>Nous accompagnons chaque client comme s'il était unique — parce qu'il l'est. Des entrepreneurs exigeants aux couples en quête d'une arrivée mémorable, nous adaptons chaque trajet à vos besoins spécifiques.</p>
-            <p>Notre flotte de véhicules de prestige, entretenue avec le plus grand soin, est le reflet de notre engagement envers l'excellence.</p>
+            <p>Taxi Marseille Alternatif (TA), c'est 6 ans d'expérience comme chauffeur VTC à Marseille. Ponctualité, discrétion et expérience : nous privilégions le confort, la sécurité et la satisfaction de chaque client.</p>
+            <p>Particuliers, touristes, hommes et femmes d'affaires, entreprises, hôtels, agences de voyage et d'événementiel : chaque trajet est adapté à vos besoins. Grâce à un réseau de chauffeurs partenaires, nous pouvons aussi répondre aux demandes simultanées.</p>
+            <p>Vous voyagez à bord d'une Tesla Model 3 noire, propre et entretenue avec soin. Langues parlées : français, arabe et un peu d'anglais.</p>
             <div class="about-values">
               <div class="about-value reveal d1">
-                <div class="about-value-title">Excellence</div>
-                <div class="about-value-desc">Un standard de qualité irréprochable sur chaque trajet</div>
+                <div class="about-value-title">Sécurité</div>
+                <div class="about-value-desc">Une conduite sereine et responsable</div>
               </div>
               <div class="about-value reveal d2">
                 <div class="about-value-title">Ponctualité</div>
@@ -1543,8 +1559,8 @@
                 <div class="about-value-desc">Confidentialité et professionnalisme absolus</div>
               </div>
               <div class="about-value reveal d4">
-                <div class="about-value-title">Confort</div>
-                <div class="about-value-desc">Des véhicules premium pour votre bien-être</div>
+                <div class="about-value-title">Satisfaction</div>
+                <div class="about-value-desc">Chaque client compte, à chaque trajet</div>
               </div>
             </div>
           </div>
@@ -1552,16 +1568,16 @@
       </div>
     </section>
     <section class="cta-band">
-      <div class="section-label reveal">Rejoignez-nous</div>
-      <h2 class="reveal d1">Faites l'expérience du <em>transport d'exception</em></h2>
+      <div class="section-label reveal">Réservation</div>
+      <h2 class="reveal d1">Réservez votre <em>chauffeur</em> 7j/7 et 24h/24</h2>
       <div class="reveal d2" style="display:flex;justify-content:center">
-        <a href="tel:+33658500439" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+        <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
       </div>
     </section>
     <footer>
       <div class="footer-inner">
         <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
-          <p class="footer-copy">© 2025 <span>PrestigeRide</span>. Tous droits réservés.</p>
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
         </div>
       </div>
     </footer>
@@ -1582,7 +1598,7 @@
               <svg viewBox="0 0 24 24"><path d="M3 17h18M5 17l1-5h12l1 5M8 12l1-4h6l1 4"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg>
             </div>
             <h3 class="service-title">Transfert Aéroport</h3>
-            <p class="service-desc">Marseille-Provence, Nice, Lyon — suivi des vols en temps réel, accueil avec pancarte, aide aux bagages.</p>
+            <p class="service-desc">Tous les aéroports de France, dont Marseille-Provence. Accueil avec pancarte et aide aux bagages.</p>
           </div>
           <div class="service-card reveal d2">
             <span class="service-num">02</span>
@@ -1590,7 +1606,7 @@
               <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
             </div>
             <h3 class="service-title">Voyages d'Affaires</h3>
-            <p class="service-desc">WiFi embarqué, chargeurs disponibles, prise en charge à l'adresse de votre choix. Travaillez pendant le trajet.</p>
+            <p class="service-desc">Clientèle professionnelle, entreprises et hôtels : Wi-Fi à bord, chargeurs, prise en charge à l'adresse de votre choix.</p>
           </div>
           <div class="service-card reveal d3">
             <span class="service-num">03</span>
@@ -1598,7 +1614,7 @@
               <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
             </div>
             <h3 class="service-title">Mise à Disposition</h3>
-            <p class="service-desc">Votre chauffeur personnel à l'heure — courses, rendez-vous multiples, journée complète.</p>
+            <p class="service-desc">Votre chauffeur à l'heure — rendez-vous multiples, demi-journée ou journée complète. Tarif sur devis.</p>
           </div>
           <div class="service-card reveal d1">
             <span class="service-num">04</span>
@@ -1606,8 +1622,41 @@
               <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
             </div>
             <h3 class="service-title">Longue Distance</h3>
-            <p class="service-desc">Marseille — Lyon, Marseille — Paris, Marseille — Monaco, trajets inter-villes en toute sérénité.</p>
+            <p class="service-desc">Trajets inter-villes partout en France au départ de Marseille, en toute sérénité. Tarif sur devis.</p>
           </div>
+          <div class="service-card reveal d2">
+            <span class="service-num">05</span>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><line x1="5" y1="11" x2="19" y2="11"/><path d="M8 21l2-4M16 21l-2-4"/></svg>
+            </div>
+            <h3 class="service-title">Transfert Gare</h3>
+            <p class="service-desc">Gare Saint-Charles, Aix-en-Provence TGV et toutes les gares de France. Aide aux bagages.</p>
+          </div>
+          <div class="service-card reveal d3">
+            <span class="service-num">06</span>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18 5.5 22 7 14.5 2 9.5 9 9"/></svg>
+            </div>
+            <h3 class="service-title">Événements</h3>
+            <p class="service-desc">Tous types d'événements : mariages, anniversaires, baptêmes, soirées, galas, séminaires, salons, concerts, matchs…</p>
+          </div>
+          <div class="service-card reveal d1">
+            <span class="service-num">07</span>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><polygon points="1 6 8 3 16 6 23 3 23 18 16 21 8 18 1 21"/><line x1="8" y1="3" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="21"/></svg>
+            </div>
+            <h3 class="service-title">Excursions &amp; Tourisme</h3>
+            <p class="service-desc">Découvrez Marseille, les calanques et la Provence avec un chauffeur à votre disposition.</p>
+          </div>
+          <div class="service-card reveal d2">
+            <span class="service-num">08</span>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg>
+            </div>
+            <h3 class="service-title">Familles</h3>
+            <p class="service-desc">Siège bébé et rehausseur sur demande. 4 passagers, 2 grandes valises et 2 petites.</p>
+          </div>
+
         </div>
       </div>
     </section>
@@ -1615,13 +1664,13 @@
       <div class="section-label reveal">Contactez-nous</div>
       <h2 class="reveal d1">Un service <em>sur mesure</em><br/>pour chaque besoin</h2>
       <div class="reveal d2" style="display:flex;justify-content:center">
-        <a href="tel:+33658500439" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+        <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
       </div>
     </section>
     <footer>
       <div class="footer-inner">
         <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
-          <p class="footer-copy">© 2025 <span>PrestigeRide</span>. Tous droits réservés.</p>
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
         </div>
       </div>
     </footer>
@@ -1636,7 +1685,7 @@
         <h2 class="section-title reveal d1">Flotte</h2>
         <div class="section-divider reveal d2"></div>
         <p style="color:var(--gray-2);font-size:.93rem;max-width:540px;line-height:1.8;margin-top:.5rem" class="reveal d3">
-          Notre véhicule est entretenu méticuleusement, nettoyé avant chaque trajet et équipé des dernières technologies pour votre confort.
+          Notre véhicule est entretenu méticuleusement et nettoyé avant chaque trajet. À bord : eau, Wi-Fi, chargeurs de téléphone, et siège bébé ou rehausseur sur demande.
         </p>
         <div class="fleet-grid" style="grid-template-columns: minmax(0, 460px); justify-content: center;">
 
@@ -1658,7 +1707,7 @@
             <div class="fleet-body">
               <div class="fleet-badge">Électrique · Prestige</div>
               <h3 class="fleet-name">Tesla Model 3</h3>
-              <p class="fleet-desc">Technologie de pointe, silencieuse et puissante. Autonomie exceptionnelle, habitacle épuré, autopilot avancé. Noir laqué, intérieur cuir sombre et bois clair.</p>
+              <p class="fleet-desc">100 % électrique, silencieuse et confortable. Couleur noire, habitacle épuré. Jusqu'à 4 passagers avec 2 grandes valises et 2 petites.</p>
               <div class="fleet-specs">
                 <div class="fleet-spec">
                   <span class="fleet-spec-val">4</span>
@@ -1669,8 +1718,8 @@
                   <span class="fleet-spec-key">Embarqué</span>
                 </div>
                 <div class="fleet-spec">
-                  <span class="fleet-spec-val">0 CO²</span>
-                  <span class="fleet-spec-key">Émissions</span>
+                  <span class="fleet-spec-val">2 + 2</span>
+                  <span class="fleet-spec-key">Valises</span>
                 </div>
               </div>
             </div>
@@ -1683,13 +1732,13 @@
       <div class="section-label reveal">Embarquement</div>
       <h2 class="reveal d1">Votre véhicule Tesla Model 3<br/><em>Réservez sur WhatsApp</em></h2>
       <div class="reveal d2" style="display:flex;justify-content:center">
-        <a href="tel:+33658500439" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+        <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
       </div>
     </section>
     <footer>
       <div class="footer-inner">
         <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
-          <p class="footer-copy">© 2025 <span>PrestigeRide</span>. Tous droits réservés.</p>
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
         </div>
       </div>
     </footer>
@@ -1720,7 +1769,7 @@
               </div>
               <div>
                 <div class="contact-item-label">Zone de service</div>
-                <div class="contact-item-val">Marseille & région PACA<br/><span style="color:var(--gray-3);font-size:.82rem">Toute la France sur demande</span></div>
+                <div class="contact-item-val">Marseille (Bouches-du-Rhône)<br/><span style="color:var(--gray-3);font-size:.82rem">Tous les aéroports et gares de France</span></div>
               </div>
             </div>
             <div class="contact-item reveal d3">
@@ -1729,20 +1778,61 @@
               </div>
               <div>
                 <div class="contact-item-label">Disponibilité</div>
-                <div class="contact-item-val">24h/24 — 7j/7</div>
+                <div class="contact-item-val">24h/24 — 7j/7<br/><span style="color:var(--gray-3);font-size:.82rem">Réservation minimum 30 min à l'avance</span></div>
               </div>
             </div>
             <div>
-              <a href="tel:+33658500439" class="btn-whatsapp"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Appeler maintenant</a>
+              <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Écrire sur WhatsApp</a>
+              <a href="tel:+33658500439" class="btn-whatsapp" style="margin-top:1rem;background:transparent;border:1px solid var(--gold);color:var(--white)">Appeler le 06 58 50 04 39</a>
             </div>
           </div>
+        </div>
+        <div class="form-card reveal" id="reservation">
+          <h3 class="form-title">Réserver votre course</h3>
+          <p class="form-intro">Remplissez le formulaire : votre demande s'ouvre dans WhatsApp, prête à être envoyée. Nous vous confirmons le prix et la prise en charge rapidement.</p>
+          <form id="bookingForm" onsubmit="handleBooking(event)">
+            <div class="form-row">
+              <div class="form-group"><label for="bf-nom">Nom</label><input id="bf-nom" name="nom" type="text" required autocomplete="name" /></div>
+              <div class="form-group"><label for="bf-tel">Téléphone</label><input id="bf-tel" name="tel" type="tel" required autocomplete="tel" /></div>
+            </div>
+            <div class="form-group"><label for="bf-type">Type de trajet</label>
+              <select id="bf-type" name="type">
+                <option>Transfert aéroport</option>
+                <option>Transfert gare (Saint-Charles…)</option>
+                <option>Trajet en ville</option>
+                <option>Longue distance</option>
+                <option>Mise à disposition</option>
+                <option>Événement</option>
+                <option>Excursion / tourisme</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="bf-depart">Adresse de départ</label><input id="bf-depart" name="depart" type="text" required /></div>
+              <div class="form-group"><label for="bf-arrivee">Destination</label><input id="bf-arrivee" name="arrivee" type="text" required /></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="bf-date">Date</label><input id="bf-date" name="date" type="date" required /></div>
+              <div class="form-group"><label for="bf-heure">Heure</label><input id="bf-heure" name="heure" type="time" required /></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="bf-pax">Passagers</label>
+                <select id="bf-pax" name="pax"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+              </div>
+              <div class="form-group"><label for="bf-bag">Bagages</label>
+                <select id="bf-bag" name="bag"><option>Aucun</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
+              </div>
+            </div>
+            <div class="form-group"><label for="bf-msg">Précisions (n° de vol ou de train, siège bébé…)</label><textarea id="bf-msg" name="msg"></textarea></div>
+            <button type="submit" class="form-submit">Envoyer ma demande sur WhatsApp</button>
+            <p class="form-note">Réservation au minimum 30 minutes avant le départ.</p>
+          </form>
         </div>
       </div>
     </section>
     <footer>
       <div class="footer-inner">
         <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
-          <p class="footer-copy">© 2025 <span>PrestigeRide</span>. Tous droits réservés.</p>
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
         </div>
       </div>
     </footer>
@@ -1757,7 +1847,7 @@
         <h2 class="section-title reveal d1">Zones <em>desservies</em><br/>depuis Marseille</h2>
         <div class="section-divider reveal d2"></div>
         <p style="color:var(--gray-2);font-size:.93rem;max-width:600px;line-height:1.8;margin-top:.5rem" class="reveal d3">
-          Basés à Marseille, nous assurons vos transferts vers toutes les villes de la région PACA et au-delà. Déplacements longue distance disponibles sur devis.
+          Basés à Marseille (13), nous assurons vos transferts vers tous les aéroports et toutes les gares de France. Déplacements longue distance sur devis.
         </p>
 
         <div class="zones-grid" style="margin-top:3rem">
@@ -1765,7 +1855,7 @@
             <div class="zone-card-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
             <div class="zone-name">Marseille</div>
             <div class="zone-dist">Base principale</div>
-            <div class="zone-desc">Aéroport Marseille-Provence, Vieux-Port, La Joliette, tous arrondissements.</div>
+            <div class="zone-desc">Aéroport Marseille-Provence, gare Saint-Charles, Vieux-Port, La Joliette, tous arrondissements.</div>
           </div>
           <div class="zone-card reveal d2">
             <div class="zone-card-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
@@ -1856,7 +1946,7 @@
         <div style="text-align:center;margin-top:4rem" class="reveal">
           <p style="color:var(--gray-2);font-size:.9rem;margin-bottom:2rem">Votre ville n'est pas dans la liste ? Contactez-nous pour un devis personnalisé.</p>
           <div style="display:flex;justify-content:center">
-            <a href="tel:+33658500439" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+            <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
           </div>
         </div>
       </div>
@@ -1864,7 +1954,205 @@
     <footer>
       <div class="footer-inner">
         <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
-          <p class="footer-copy">© 2025 <span>PrestigeRide</span>. Tous droits réservés.</p>
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  
+  <!-- ══════════════════ PAGE : TRANSFERT AÉROPORT ══════════════════ -->
+  <div class="page" id="page-aeroport">
+    <div style="height:80px;background:var(--bg-deep)"></div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-label reveal">Transfert aéroport</div>
+        <h2 class="section-title reveal d1">VTC Marseille → <em>aéroport</em></h2>
+        <div class="section-divider reveal d2"></div>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal d3">Au départ de Marseille et de ses environs, nous vous conduisons vers l'aéroport Marseille-Provence (Marignane) et vers tous les aéroports de France. Disponible 7j/7 et 24h/24, même pour les vols très tôt le matin ou tard le soir.</p>
+        <div class="zones-grid" style="margin-top:3rem">
+          <div class="zone-card reveal d1">
+            <div class="zone-name">Aéroport Marseille-Provence</div>
+            <div class="zone-dist">Marignane · ~25 km</div>
+            <div class="zone-desc">Depuis Marseille, Aix-en-Provence et tout le département. Aix → aéroport à partir de 59 €.</div>
+          </div>
+          <div class="zone-card reveal d2">
+            <div class="zone-name">Aéroport de Nice</div>
+            <div class="zone-dist">Nice Côte d'Azur</div>
+            <div class="zone-desc">Transfert longue distance au départ de Marseille. Sur devis.</div>
+          </div>
+          <div class="zone-card reveal d3">
+            <div class="zone-name">Aéroport de Toulon-Hyères</div>
+            <div class="zone-dist">Var</div>
+            <div class="zone-desc">Transfert au départ de Marseille. Sur devis.</div>
+          </div>
+          <div class="zone-card reveal d1">
+            <div class="zone-name">Montpellier, Lyon, Paris…</div>
+            <div class="zone-dist">Toute la France</div>
+            <div class="zone-desc">Tous les aéroports de France au départ de Marseille. Sur devis.</div>
+          </div>
+        </div>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)" class="reveal">Un transfert sans stress</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal">Accueil avec pancarte à votre nom à l'arrivée, aide aux bagages, eau offerte, Wi-Fi et chargeurs à bord. Tesla Model 3 : jusqu'à 4 passagers avec 2 grandes valises et 2 petites. Siège bébé ou rehausseur sur demande.</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)" class="reveal">Comment réserver ?</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal">Par téléphone, sur WhatsApp ou via le formulaire en ligne, au minimum 30 minutes avant le départ. Indiquez votre numéro de vol : nous adaptons l'heure de prise en charge. Paiement en espèces, carte bancaire, virement ou en ligne.</p>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="section-label reveal">Réservation</div>
+      <h2 class="reveal d1">Réservez votre <em>transfert aéroport</em></h2>
+      <div class="reveal d2" style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap">
+        <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+      </div>
+      <p class="reveal" style="margin-top:1.5rem"><a href="#" onclick="showPage('contact');setTimeout(()=>document.getElementById('reservation').scrollIntoView({behavior:'smooth'}),400)" style="color:var(--gold-light)">ou remplir le formulaire de réservation →</a></p>
+    </section>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ══════════════════ PAGE : GARE SAINT-CHARLES ══════════════════ -->
+  <div class="page" id="page-gare">
+    <div style="height:80px;background:var(--bg-deep)"></div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-label reveal">Transfert gare</div>
+        <h2 class="section-title reveal d1">VTC Marseille → <em>Gare Saint-Charles</em></h2>
+        <div class="section-divider reveal d2"></div>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal d3">Un train à prendre ? Nous venons vous chercher à votre adresse dans Marseille et vous déposons à la gare Saint-Charles, à l'heure. Nous assurons aussi l'arrivée : prise en charge à la sortie de votre train.</p>
+        <div class="zones-grid" style="margin-top:3rem">
+          <div class="zone-card reveal d1">
+            <div class="zone-name">Marseille → Gare Saint-Charles</div>
+            <div class="zone-dist">À partir de 25 €</div>
+            <div class="zone-desc">Depuis tous les arrondissements de Marseille.</div>
+          </div>
+          <div class="zone-card reveal d2">
+            <div class="zone-name">Gare Saint-Charles → votre adresse</div>
+            <div class="zone-dist">À l'arrivée de votre train</div>
+            <div class="zone-desc">Accueil en gare et aide aux bagages.</div>
+          </div>
+          <div class="zone-card reveal d3">
+            <div class="zone-name">Gare Aix-en-Provence TGV</div>
+            <div class="zone-dist">Sur devis</div>
+            <div class="zone-desc">Transfert au départ de Marseille.</div>
+          </div>
+          <div class="zone-card reveal d1">
+            <div class="zone-name">Toutes les gares de France</div>
+            <div class="zone-dist">Sur devis</div>
+            <div class="zone-desc">Avignon TGV, Toulon, Nice, Lyon, Paris…</div>
+          </div>
+        </div>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)" class="reveal">Pourquoi réserver un VTC ?</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal">Pas de stress pour se garer ni d'attente à la station : votre chauffeur vous attend, s'occupe de vos bagages et vous dépose devant la gare. Disponible 7j/7 et 24h/24.</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)" class="reveal">Comment réserver ?</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal">Par téléphone, sur WhatsApp ou via le formulaire en ligne, au minimum 30 minutes avant le départ. Indiquez l'heure de votre train. Des majorations peuvent s'appliquer la nuit, le dimanche et les jours fériés.</p>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="section-label reveal">Réservation</div>
+      <h2 class="reveal d1">Réservez votre <em>trajet vers la gare</em></h2>
+      <div class="reveal d2" style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap">
+        <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+      </div>
+      <p class="reveal" style="margin-top:1.5rem"><a href="#" onclick="showPage('contact');setTimeout(()=>document.getElementById('reservation').scrollIntoView({behavior:'smooth'}),400)" style="color:var(--gold-light)">ou remplir le formulaire de réservation →</a></p>
+    </section>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ══════════════════ PAGE : TARIFS ══════════════════ -->
+  <div class="page" id="page-tarifs">
+    <div style="height:80px;background:var(--bg-deep)"></div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-label reveal">Tarifs</div>
+        <h2 class="section-title reveal d1">Des prix <em>clairs</em></h2>
+        <div class="section-divider reveal d2"></div>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal d3">Prix indicatifs « à partir de ». Le prix exact vous est confirmé avant la course.</p>
+        <div class="zones-grid" style="margin-top:3rem">
+          <div class="zone-card reveal d1">
+            <div class="zone-name">Aix-en-Provence → Aéroport Marseille</div>
+            <div class="zone-dist">À partir de 59 €</div>
+            <div class="zone-desc">Transfert vers l'aéroport Marseille-Provence (Marignane).</div>
+          </div>
+          <div class="zone-card reveal d2">
+            <div class="zone-name">Marseille → Gare Saint-Charles</div>
+            <div class="zone-dist">À partir de 25 €</div>
+            <div class="zone-desc">Transfert dans Marseille vers la gare Saint-Charles.</div>
+          </div>
+          <div class="zone-card reveal d3">
+            <div class="zone-name">Mise à disposition</div>
+            <div class="zone-dist">Sur devis</div>
+            <div class="zone-desc">Chauffeur à l'heure, demi-journée ou journée complète.</div>
+          </div>
+          <div class="zone-card reveal d1">
+            <div class="zone-name">Longue distance</div>
+            <div class="zone-dist">Sur devis</div>
+            <div class="zone-desc">Tous les aéroports et toutes les gares de France.</div>
+          </div>
+        </div>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)" class="reveal">Majorations</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal">Des majorations peuvent s'appliquer la nuit, le dimanche, les jours fériés et en cas de bagages supplémentaires. Elles vous sont annoncées avant la réservation.</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)" class="reveal">Moyens de paiement</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal">Espèces, carte bancaire, virement et paiement en ligne.</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)" class="reveal">Réservation</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px" class="reveal">Par téléphone ou WhatsApp au 06 58 50 04 39, au minimum 30 minutes avant le départ.</p>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="section-label reveal">Devis gratuit</div>
+      <h2 class="reveal d1">Demandez votre <em>prix</em></h2>
+      <div class="reveal d2" style="display:flex;justify-content:center">
+        <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg">Réserver sur WhatsApp — 06 58 50 04 39</a>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ══════════════════ PAGE : MENTIONS LÉGALES ══════════════════ -->
+  <div class="page" id="page-mentions">
+    <div style="height:80px;background:var(--bg-deep)"></div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-label">Informations légales</div>
+        <h2 class="section-title">Mentions <em>légales</em></h2>
+        <div class="section-divider"></div>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)">Éditeur du site</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px">Taxi Marseille Alternatif (TA)<br/>
+        Micro-entreprise<br/>
+        Siège : 1 rue des Frégates, 13015 Marseille<br/>
+        SIREN : 892 781 014<br/>
+        Inscription au registre des exploitants VTC : EVTC013210276<br/>
+        Téléphone : 06 58 50 04 39</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)">Assurance</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px">Responsabilité civile professionnelle : MFA.</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)">Hébergement</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px">Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — vercel.com</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)">Activité</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px">Transport de personnes par voiture de transport avec chauffeur (VTC), uniquement sur réservation préalable.</p>
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin-top:2.5rem;color:var(--white)">Données personnelles</h3>
+        <p style="color:var(--gray-2);font-size:.93rem;line-height:1.8;margin-top:1rem;max-width:720px">Le formulaire de réservation n'enregistre aucune donnée sur ce site : il prépare un message WhatsApp que vous envoyez vous-même. Les informations transmises par téléphone ou WhatsApp servent uniquement à organiser votre course. Vous pouvez demander leur suppression au 06 58 50 04 39.</p>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,.04);padding-top:2rem">
+          <p class="footer-copy">© 2026 <span>Taxi Marseille Alternatif</span>. Tous droits réservés. — <a href="#" onclick="showPage('mentions')" style="color:var(--gray-3);text-decoration:none">Mentions légales</a></p>
         </div>
       </div>
     </footer>
@@ -1884,6 +2172,7 @@
       setTimeout(() => target.classList.remove('page-fade'), 600);
 
       currentPage = name;
+      history.replaceState(null, '', name === 'accueil' ? location.pathname : '#' + name);
       window.scrollTo({ top: 0, behavior: 'smooth' });
 
       document.querySelectorAll('.menu-link').forEach(a => {
@@ -1935,7 +2224,7 @@
     function initCounters() {
       document.querySelectorAll('[data-target]').forEach(el => {
         const target = +el.dataset.target;
-        const suffix = target === 98 ? '%' : (target === 24 ? 'h' : '+');
+        const suffix = target === 6 ? ' ans' : (target === 24 ? 'h' : (target === 7 ? 'j' : ''));
         let start = 0;
         const step = target / 60;
         const timer = setInterval(() => {
@@ -1986,7 +2275,7 @@
               : p.maxOpacity;
           ctx.beginPath();
           ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(201,168,76,${p.opacity})`;
+          ctx.fillStyle = `rgba(59,130,246,${p.opacity})`;
           ctx.fill();
         });
         requestAnimationFrame(draw);
@@ -2017,7 +2306,7 @@
           const dx    = (e.clientX - cx) / (rect.width  / 2);
           const dy    = (e.clientY - cy) / (rect.height / 2);
           card.style.transform = `perspective(900px) rotateY(${dx * 6}deg) rotateX(${-dy * 5}deg) translateY(-6px)`;
-          card.style.boxShadow = `${-dx * 12}px ${-dy * 12}px 40px rgba(0,0,0,.5), 0 0 30px rgba(201,168,76,.15)`;
+          card.style.boxShadow = `${-dx * 12}px ${-dy * 12}px 40px rgba(0,0,0,.5), 0 0 30px rgba(59,130,246,.15)`;
         });
         card.addEventListener('mouseleave', () => {
           card.style.transform = '';
@@ -2064,6 +2353,25 @@
       document.addEventListener('mouseleave', () => { spot.style.opacity = '0'; });
     }
 
+    /* ── Formulaire de réservation → WhatsApp ── */
+    function handleBooking(e) {
+      e.preventDefault();
+      const f = e.target, v = n => f.elements[n].value.trim();
+      const d = v('date') ? v('date').split('-').reverse().join('/') : '';
+      const lines = [
+        'Bonjour, je souhaite réserver une course :',
+        '• Nom : ' + v('nom'),
+        '• Téléphone : ' + v('tel'),
+        '• Trajet : ' + v('type'),
+        '• Départ : ' + v('depart'),
+        '• Destination : ' + v('arrivee'),
+        '• Date et heure : ' + d + ' à ' + v('heure'),
+        '• Passagers : ' + v('pax') + ' — Bagages : ' + v('bag')
+      ];
+      if (v('msg')) lines.push('• Précisions : ' + v('msg'));
+      window.open('https://wa.me/33658500439?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+    }
+
     /* ── Init ── */
     document.addEventListener('DOMContentLoaded', () => {
       initReveal();
@@ -2072,6 +2380,8 @@
       initHero();
       initTilt();
       initFleetCarousels();
+      const h = location.hash.slice(1);
+      if (h && document.getElementById('page-' + h)) showPage(h);
       initCursor();
       document.querySelector('.nav-logo').addEventListener('click', closeMenu);
     });
