@@ -1536,3 +1536,21 @@
     .lang-link { display: inline-flex; align-items: center; gap: .4rem; }
     .lang-link .flag { width: 20px; height: 14px; border-radius: 2px; flex: none; }
     @media (max-width: 400px) { .lang-link .flag { width: 18px; height: 12px; } }
+
+    /* ─── Ajustements mobile (titre, boutons flottants) ─── */
+    @media (max-width: 600px) {
+      .hero-title { font-size: clamp(1.85rem, 8.2vw, 2.6rem); line-height: 1.02; }
+    }
+    /* Bouton appel : même effet que WhatsApp (ondes + sonnerie) */
+    .call-float::before, .call-float::after {
+      content: ''; position: absolute; inset: 0; border-radius: 50%;
+      background: var(--gold); z-index: 1; animation: whatsappRipple 2.4s ease-out infinite;
+    }
+    .call-float::after { animation-delay: 1.2s; }
+    .call-float svg { position: relative; z-index: 2; animation: whatsappRing 2.6s ease-in-out infinite; }
+    .call-float { transition: transform var(--transition), box-shadow var(--transition), opacity .3s ease; }
+    .call-float:hover { transform: scale(1.08); box-shadow: 0 14px 36px rgba(59,130,246,.5); }
+    /* Boutons ronds masqués pendant qu'on remplit un formulaire */
+    .whatsapp-float { transition: transform var(--transition), box-shadow var(--transition), opacity .3s ease; }
+    body.form-active .whatsapp-float, body.form-active .call-float { opacity: 0; pointer-events: none; transform: scale(.6); }
+    @media (prefers-reduced-motion: reduce) { .call-float::before, .call-float::after, .call-float svg { animation: none; } }

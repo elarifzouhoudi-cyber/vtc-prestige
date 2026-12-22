@@ -329,3 +329,12 @@
       document.querySelector('.nav-logo').addEventListener('click', closeMenu);
       document.querySelectorAll('.menu-nav-list a[href*="#reservation"]').forEach(l => l.addEventListener('click', closeMenu));
     });
+
+/* ── Boutons ronds masqués pendant la saisie d'un formulaire ── */
+(function () {
+  const isField = el => el && el.closest && el.closest('form') && /^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName);
+  document.addEventListener('focusin', e => { if (isField(e.target)) document.body.classList.add('form-active'); });
+  document.addEventListener('focusout', () => setTimeout(() => {
+    if (!isField(document.activeElement)) document.body.classList.remove('form-active');
+  }, 150));
+})();
