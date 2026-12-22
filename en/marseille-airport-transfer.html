@@ -29,9 +29,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css?v=5" />
+  <link rel="stylesheet" href="/assets/style.css?v=6" />
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-  <script src="/assets/app.js?v=5" defer></script>
+  <script src="/assets/app.js?v=6" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TaxiService", "@id": "https://vtc-prestige.vercel.app/#entreprise", "name": "Taxi Marseille Alternatif", "description": "Private driver in Marseille with a Tesla Model 3, 24/7.", "url": "https://vtc-prestige.vercel.app/en", "image": "https://vtc-prestige.vercel.app/img/og-vtc-marseille.jpg", "telephone": "+33658500439", "areaServed": "Marseille", "knowsLanguage": ["fr", "ar", "en"]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What happens if my flight time changes?", "acceptedAnswer": {"@type": "Answer", "text": "With your flight number, we adapt the pick-up time."}}, {"@type": "Question", "name": "Do you have child seats?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, a baby seat or booster seat is available on request."}}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vtc-prestige.vercel.app/en"}, {"@type": "ListItem", "position": 2, "name": "Airport", "item": "https://vtc-prestige.vercel.app/en/marseille-airport-transfer"}]}</script>
@@ -109,45 +109,40 @@
       <div class="section-inner">
         <div class="form-card reveal" id="reservation">
           <h2 class="form-title">Book your ride</h2>
-          <p class="form-intro">Fill in the form: your request opens in WhatsApp, ready to send. We then confirm the price and the pick-up.</p>
+          <p class="form-intro">Tell us about your trip: you get a reply with the price within 30 min.</p>
           <form id="bookingForm" onsubmit="handleBooking(event)">
             <div class="form-row">
-              <div class="form-group"><label for="bf-nom">Name</label><input id="bf-nom" name="nom" type="text" required autocomplete="name" /></div>
-              <div class="form-group"><label for="bf-tel">Phone</label><input id="bf-tel" name="tel" type="tel" required autocomplete="tel" /></div>
+              <div class="form-group"><label for="bf-depart">Pick-up</label><input id="bf-depart" name="depart" type="text" required placeholder="Address, hotel, station, airport…" /></div>
+              <div class="form-group"><label for="bf-arrivee">Destination</label><input id="bf-arrivee" name="arrivee" type="text" required placeholder="Address, city, airport…" /></div>
             </div>
-            <div class="form-group"><label for="bf-type">Type of trip</label>
-              <select id="bf-type" name="type">
-                <option selected value="Transfert aéroport">Airport transfer</option>
-                <option value="Transfert gare">Train station transfer</option>
-                <option value="Port de croisière">Cruise port transfer</option>
-                <option value="Trajet en ville">City ride</option>
-                <option value="Longue distance">Long distance</option>
-                <option value="Mise à disposition">Driver by the hour</option>
-                <option value="Événement">Event</option>
-                <option value="Excursion / tourisme">Day trip or shore excursion</option>
-              </select>
-            </div>
-            <div class="form-row">
-              <div class="form-group"><label for="bf-depart">Pick-up address</label><input id="bf-depart" name="depart" type="text" required /></div>
-              <div class="form-group"><label for="bf-arrivee">Destination</label><input id="bf-arrivee" name="arrivee" type="text" required /></div>
-            </div>
-            <div class="form-row">
+            <div class="form-row form-row-3">
               <div class="form-group"><label for="bf-date">Date</label><input id="bf-date" name="date" type="date" required /></div>
               <div class="form-group"><label for="bf-heure">Time</label><input id="bf-heure" name="heure" type="time" required /></div>
+              <div class="form-group"><label for="bf-pax">Passengers</label><select id="bf-pax" name="pax"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
             </div>
-            <div class="form-group"><label for="bf-num">Flight, train or ship (optional)</label><input id="bf-num" name="num" type="text" autocomplete="off" /></div>
             <div class="form-row">
-              <div class="form-group"><label for="bf-pax">Passengers</label>
-                <select id="bf-pax" name="pax"><option>1</option><option>2</option><option>3</option><option>4</option></select>
-              </div>
-              <div class="form-group"><label for="bf-bag">Luggage</label>
-                <select id="bf-bag" name="bag"><option value="Aucun">None</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
-              </div>
+              <div class="form-group"><label for="bf-nom">Your name</label><input id="bf-nom" name="nom" type="text" required autocomplete="name" /></div>
+              <div class="form-group"><label for="bf-tel">Phone</label><input id="bf-tel" name="tel" type="tel" required autocomplete="tel" inputmode="tel" placeholder="With country code, e.g. +44…" /></div>
             </div>
-            <div class="form-group"><label for="bf-msg">Notes (child seat, stop on the way…)</label><textarea id="bf-msg" name="msg"></textarea></div>
+            <details class="form-more">
+              <summary>Add details <em>(optional)</em><span class="faq-plus"></span></summary>
+              <div class="form-more-in">
+                <div class="form-row">
+                  <div class="form-group"><label for="bf-type">Type of trip</label><select id="bf-type" name="type"><option value="">Not specified</option><option value="Transfert aéroport" selected>Airport transfer</option><option value="Transfert gare">Train station transfer</option><option value="Port de croisière">Cruise port transfer</option><option value="Trajet en ville">City ride</option><option value="Longue distance">Long distance</option><option value="Mise à disposition">Driver by the hour</option><option value="Événement">Event</option><option value="Excursion / tourisme">Day trip or shore excursion</option></select></div>
+                  <div class="form-group"><label for="bf-num">Flight, train or ship</label><input id="bf-num" name="num" type="text" autocomplete="off" /></div>
+                </div>
+                <div class="form-group"><label for="bf-bag">Luggage</label><select id="bf-bag" name="bag"><option value="">Not specified</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+                <div class="form-checks">
+                  <label><input type="checkbox" name="retour" /> Return trip</label>
+                  <label><input type="checkbox" name="siege" /> Baby or booster seat</label>
+                </div>
+                <div class="form-group"><label for="bf-msg">Anything else</label><textarea id="bf-msg" name="msg" placeholder="Stop on the way, return time, pet…"></textarea></div>
+              </div>
+            </details>
             <p class="form-error" id="bookingError" role="alert" hidden></p>
-            <button type="submit" class="form-submit">Send my request on WhatsApp</button>
-            <p class="form-note">Please book at least 30 minutes before departure.</p>
+            <button type="submit" class="form-submit">Get my price on WhatsApp</button>
+            <p class="form-ok" id="bookingOk" role="status" hidden>Your message is ready in WhatsApp: just press Send.<br/>WhatsApp did not open? <a href="tel:+33658500439">Call +33 6 58 50 04 39</a></p>
+            <p class="form-note">At least 30 minutes before departure. Nothing is stored on this website: your request goes straight to WhatsApp.</p>
           </form>
         </div>
         <div class="booking-alt reveal"><span>Prefer to talk?</span> <a href="tel:+33658500439" class="btn-ghost">Call +33 6 58 50 04 39</a> <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-ghost">WhatsApp</a></div>

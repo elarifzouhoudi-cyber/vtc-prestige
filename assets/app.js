@@ -170,32 +170,38 @@
     }
 
     /* ── Formulaire de réservation → WhatsApp ── */
+    /* Message destiné au chauffeur : toujours en français, l'essentiel d'abord */
     function handleBooking(e) {
       e.preventDefault();
       const f = e.target, v = n => f.elements[n].value.trim();
-      const err = document.getElementById('bookingError');
+      const en = document.documentElement.lang === 'en';
+      const err = document.getElementById('bookingError'), ok = document.getElementById('bookingOk');
+      const fail = (msg, field) => { err.textContent = msg; err.hidden = false; ok.hidden = true; f.elements[field].focus(); };
+      if (v('tel').replace(/\D/g, '').length < 8) return fail(en ? 'Please check your phone number.' : 'Vérifiez votre numéro de téléphone.', 'tel');
       const when = new Date(v('date') + 'T' + v('heure'));
-      if (when.getTime() < Date.now() + 30 * 60000) {
-        const en = document.documentElement.lang === "en";
-        err.textContent = en ? "Please choose a departure at least 30 minutes from now. For an urgent request, call +33 6 58 50 04 39." : "Choisissez un départ dans 30 minutes au minimum. Pour une demande urgente, appelez le 06 58 50 04 39.";
-        err.hidden = false;
-        return;
-      }
+      if (!(when.getTime() >= Date.now() + 30 * 60000)) return fail(en ? 'Please choose a departure at least 30 minutes from now. For an urgent request, call +33 6 58 50 04 39.' : 'Choisissez un départ dans 30 minutes au minimum. Pour une demande urgente, appelez le 06 58 50 04 39.', 'heure');
       err.hidden = true;
-      const d = v('date') ? v('date').split('-').reverse().join('/') : '';
+      const jour = when.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
       const lines = [
-        document.documentElement.lang === 'en' ? 'Hello, I would like to book a ride (client anglophone) :' : 'Bonjour, je souhaite réserver une course :',
-        '• Nom : ' + v('nom'),
-        '• Téléphone : ' + v('tel'),
-        '• Trajet : ' + v('type'),
-        '• Départ : ' + v('depart'),
-        '• Destination : ' + v('arrivee'),
-        '• Date et heure : ' + d + ' à ' + v('heure'),
-        '• Passagers : ' + v('pax') + ' — Bagages : ' + v('bag')
+        '*DEMANDE DE COURSE*' + (en ? ' (client anglophone)' : ''), '',
+        '*Départ :* ' + v('depart'),
+        '*Destination :* ' + v('arrivee'),
+        '*Date :* ' + jour + ' à ' + v('heure').replace(':', 'h'),
+        '*Passagers :* ' + v('pax'),
+        '*Nom :* ' + v('nom'),
+        '*Téléphone :* ' + v('tel')
       ];
-      if (v('num')) lines.push('• N° de vol, train ou navire : ' + v('num'));
-      if (v('msg')) lines.push('• Précisions : ' + v('msg'));
+      const extra = [];
+      if (v('type')) extra.push('Type : ' + v('type'));
+      if (v('num')) extra.push('Vol, train ou navire : ' + v('num'));
+      if (v('bag')) extra.push('Bagages : ' + v('bag'));
+      if (f.elements.retour.checked) extra.push('Aller-retour : oui');
+      if (f.elements.siege.checked) extra.push('Siège bébé ou rehausseur : oui');
+      if (v('msg')) extra.push('Remarque : ' + v('msg'));
+      if (extra.length) lines.push('', '*Précisions*', ...extra.map(x => '- ' + x));
+      lines.push('', en ? 'Could you please confirm the price?' : 'Pouvez-vous me confirmer le prix ?');
       window.open('https://wa.me/33658500439?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+      ok.hidden = false;
     }
 
     /* ═══════════════ FOCUS — interactions premium ═══════════════ */
