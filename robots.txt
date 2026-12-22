@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vtc-prestige.vercel.app/sitemap.xml
