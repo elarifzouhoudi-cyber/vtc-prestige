@@ -1561,3 +1561,7 @@
     .form-card { border-radius: 24px; }
     .form-group input, .form-group select, .form-group textarea, .form-more { border-radius: 16px; }
     .form-submit { border-radius: 999px; }
+
+    /* Texte « Notre engagement » : les mots s'éclairent en blanc franc au défilement */
+    .reveal-words .w { opacity: .12; color: inherit; transition: opacity .6s var(--ease), color .6s var(--ease), text-shadow .6s var(--ease); }
+    .statement-text span .w.on, .reveal-words .w.on { opacity: 1; color: var(--white); text-shadow: 0 0 24px rgba(255,255,255,.18); }
