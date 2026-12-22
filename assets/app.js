@@ -192,6 +192,7 @@
         '*Téléphone :* ' + v('tel')
       ];
       const extra = [];
+      if (v('email')) extra.push('E-mail : ' + v('email'));
       if (v('type')) extra.push('Type : ' + v('type'));
       if (v('num')) extra.push('Vol, train ou navire : ' + v('num'));
       if (v('bag')) extra.push('Bagages : ' + v('bag'));
@@ -316,6 +317,8 @@
       initLenis();
       initMagnetic();
       focusRefresh();
+      const mail = document.getElementById('bf-email');
+      if (mail) mail.addEventListener('invalid', () => { mail.closest('details').open = true; });
       const bd = document.getElementById('bf-date');
       if (bd) { const n = new Date(); bd.min = new Date(n - n.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
       /* anciens liens du type /#tarifs -> nouvelles adresses */
