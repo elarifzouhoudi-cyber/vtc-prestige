@@ -176,14 +176,15 @@
       const err = document.getElementById('bookingError');
       const when = new Date(v('date') + 'T' + v('heure'));
       if (when.getTime() < Date.now() + 30 * 60000) {
-        err.textContent = "Choisissez un départ dans 30 minutes au minimum. Pour une demande urgente, appelez le 06 58 50 04 39.";
+        const en = document.documentElement.lang === "en";
+        err.textContent = en ? "Please choose a departure at least 30 minutes from now. For an urgent request, call +33 6 58 50 04 39." : "Choisissez un départ dans 30 minutes au minimum. Pour une demande urgente, appelez le 06 58 50 04 39.";
         err.hidden = false;
         return;
       }
       err.hidden = true;
       const d = v('date') ? v('date').split('-').reverse().join('/') : '';
       const lines = [
-        'Bonjour, je souhaite réserver une course :',
+        document.documentElement.lang === 'en' ? 'Hello, I would like to book a ride (client anglophone) :' : 'Bonjour, je souhaite réserver une course :',
         '• Nom : ' + v('nom'),
         '• Téléphone : ' + v('tel'),
         '• Trajet : ' + v('type'),
@@ -192,7 +193,7 @@
         '• Date et heure : ' + d + ' à ' + v('heure'),
         '• Passagers : ' + v('pax') + ' — Bagages : ' + v('bag')
       ];
-      if (v('num')) lines.push('• N° de vol ou de train : ' + v('num'));
+      if (v('num')) lines.push('• N° de vol, train ou navire : ' + v('num'));
       if (v('msg')) lines.push('• Précisions : ' + v('msg'));
       window.open('https://wa.me/33658500439?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
     }

@@ -1492,3 +1492,7 @@
     .link-grid a { color: var(--gold-light); text-decoration: none; border: 1px solid rgba(127,176,255,.35); border-radius: 999px; padding: .65rem 1.2rem; font-size: .9rem; }
     .link-grid a:hover { border-color: var(--gold); }
     .form-error { color: #ffb4b4; font-size: .9rem; margin-top: 1rem; }
+
+    .lang-link { margin-left: auto; margin-right: 1rem; color: var(--white); text-decoration: none; font-size: .85rem; font-weight: 500; letter-spacing: .08em; padding: .6rem .7rem; }
+    .lang-link:hover { color: var(--gold-light); }
+    @media (max-width: 600px) { .lang-link { margin-right: .3rem; } }
