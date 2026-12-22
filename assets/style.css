@@ -1556,3 +1556,8 @@
     @media (prefers-reduced-motion: reduce) { .call-float::before, .call-float::after, .call-float svg { animation: none; } }
 
     #vehicule { scroll-margin-top: 0; }
+
+    /* Formulaire arrondi (option D) */
+    .form-card { border-radius: 24px; }
+    .form-group input, .form-group select, .form-group textarea, .form-more { border-radius: 16px; }
+    .form-submit { border-radius: 999px; }
