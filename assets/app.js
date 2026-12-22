@@ -273,7 +273,7 @@
         let best = 0, bestD = Infinity;
         items.forEach((it, i) => { const r = it.getBoundingClientRect(); const d = Math.abs(r.top + r.height / 2 - vh / 2); if (d < bestD) { bestD = d; best = i; } });
         items.forEach((it, i) => it.classList.toggle('active', i === best));
-        document.querySelectorAll('.swap-img').forEach(img => img.classList.toggle('active', +img.dataset.img === best));
+        document.querySelectorAll('.swap-img').forEach(img => img.classList.toggle('active', +img.dataset.img === +(items[best].dataset.img ?? best)));
         const cap = document.getElementById('swapCaption');
         if (cap) cap.textContent = items[best].querySelector('.svc-title').textContent;
       }
