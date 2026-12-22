@@ -26,9 +26,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css?v=4" />
+  <link rel="stylesheet" href="/assets/style.css?v=5" />
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-  <script src="/assets/app.js?v=4" defer></script>
+  <script src="/assets/app.js?v=5" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TaxiService","@id":"https://vtc-prestige.vercel.app/#entreprise","name":"Taxi Marseille Alternatif","description":"Chauffeur VTC à Marseille en Tesla Model 3 : transferts aéroport et gare, longue distance, mise à disposition, événements. Disponible 7j/7 et 24h/24.","url":"https://vtc-prestige.vercel.app/","image":"https://vtc-prestige.vercel.app/img/og-vtc-marseille.jpg","telephone":"+33658500439","priceRange":"€€","address":{"@type":"PostalAddress","addressLocality":"Marseille","postalCode":"13000","addressRegion":"Bouches-du-Rhône","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":43.2965,"longitude":5.3698},"areaServed":[{"@type":"City","name":"Marseille"},{"@type":"City","name":"Aix-en-Provence"},{"@type":"City","name":"Aubagne"},{"@type":"City","name":"Cassis"},{"@type":"City","name":"La Ciotat"},{"@type":"City","name":"Martigues"},{"@type":"City","name":"Toulon"},{"@type":"City","name":"Arles"},{"@type":"City","name":"Avignon"},{"@type":"City","name":"Montpellier"},{"@type":"City","name":"Nice"},{"@type":"City","name":"Cannes"},{"@type":"City","name":"Saint-Tropez"},{"@type":"City","name":"Monaco"}],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},"paymentAccepted":"Espèces, carte bancaire, virement, paiement en ligne","knowsLanguage":["fr","ar","en"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Prestations VTC","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Transfert VTC Marseille ou Aix-en-Provence → aéroport Marseille-Provence"},"priceSpecification":{"@type":"PriceSpecification","minPrice":59,"priceCurrency":"EUR"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Transfert VTC Marseille → gare Saint-Charles"},"priceSpecification":{"@type":"PriceSpecification","minPrice":25,"priceCurrency":"EUR"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mise à disposition avec chauffeur"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Longue distance et excursions"}}]}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://vtc-prestige.vercel.app/"},{"@type":"ListItem","position":2,"name":"À propos","item":"https://vtc-prestige.vercel.app/a-propos"}]}</script>
 </head>
@@ -69,7 +69,7 @@
 <li><a href="/transfert-aeroport-marseille" class="menu-link" data-page="aeroport">Transfert Aéroport</a></li>
       <li><a href="/transfert-gare-saint-charles-marseille" class="menu-link" data-page="gare">Gare Saint-Charles</a></li>
       <li><a href="/tarifs" class="menu-link" data-page="tarifs">Tarifs</a></li>
-      <li><a href="/contact#reservation" class="menu-link">Réservation en ligne</a></li>
+      <li><a href="#reservation" class="menu-link">Réservation en ligne</a></li>
       <li><a href="/contact"   class="menu-link" data-page="contact">Contact</a></li>
       <li><a href="/zones-desservies"    class="menu-link" data-page="zones">Zones Desservies</a></li>
     </ul>
@@ -123,11 +123,52 @@
         </div>
       </div>
     </section>
-    <section class="cta-band">
-      <div class="section-label reveal">Réservation</div>
-      <h2 class="reveal d1">Réservez votre <em>chauffeur</em> 7j/7 et 24h/24</h2>
-      <div class="reveal d2" style="display:flex;justify-content:center">
-        <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-whatsapp btn-whatsapp-lg"><svg viewBox="0 0 32 32"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.625.86 5.055 2.315 7.02L4.999 27l5.157-1.352A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.78 9.78 0 0 1-4.98-1.363l-.357-.213-3.06.803.817-2.982-.232-.306A9.8 9.8 0 0 1 6.182 15c0-5.421 4.398-9.818 9.819-9.818S25.82 9.579 25.82 15 21.422 24.818 16.001 24.818zm5.396-7.34c-.297-.148-1.755-.866-2.027-.964-.272-.099-.47-.148-.668.148-.198.297-.767.964-.94 1.163-.173.198-.347.223-.644.075-.297-.148-1.253-.462-2.386-1.472-.882-.787-1.478-1.76-1.651-2.057-.173-.297-.019-.457.13-.605.134-.133.297-.347.446-.52.148-.173.198-.297.297-.495.099-.198.05-.372-.025-.52-.075-.148-.668-1.61-.916-2.204-.241-.579-.486-.5-.668-.51-.173-.008-.372-.01-.57-.01a1.096 1.096 0 0 0-.792.372c-.272.297-1.04 1.016-1.04 2.478 0 1.462 1.065 2.874 1.213 3.073.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.755-.717 2.003-1.41.248-.693.248-1.287.173-1.41-.075-.124-.272-.198-.57-.347z"/></svg>Réserver sur WhatsApp — 06 58 50 04 39</a>
+    <section class="section booking-section">
+      <div class="section-inner">
+        <div class="form-card reveal" id="reservation">
+          <h2 class="form-title">Réserver votre course</h2>
+          <p class="form-intro">Remplissez le formulaire : votre demande s'ouvre dans WhatsApp, prête à être envoyée. Nous vous confirmons le prix et la prise en charge rapidement.</p>
+          <form id="bookingForm" onsubmit="handleBooking(event)">
+            <div class="form-row">
+              <div class="form-group"><label for="bf-nom">Nom</label><input id="bf-nom" name="nom" type="text" required autocomplete="name" /></div>
+              <div class="form-group"><label for="bf-tel">Téléphone</label><input id="bf-tel" name="tel" type="tel" required autocomplete="tel" /></div>
+            </div>
+            <div class="form-group"><label for="bf-type">Type de trajet</label>
+              <select id="bf-type" name="type">
+                <option>Transfert aéroport</option>
+                <option>Transfert gare (Saint-Charles…)</option>
+                <option>Port de croisière</option>
+                <option>Trajet en ville</option>
+                <option>Longue distance</option>
+                <option>Mise à disposition</option>
+                <option>Événement</option>
+                <option>Excursion / tourisme</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="bf-depart">Adresse de départ</label><input id="bf-depart" name="depart" type="text" required /></div>
+              <div class="form-group"><label for="bf-arrivee">Destination</label><input id="bf-arrivee" name="arrivee" type="text" required /></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="bf-date">Date</label><input id="bf-date" name="date" type="date" required /></div>
+              <div class="form-group"><label for="bf-heure">Heure</label><input id="bf-heure" name="heure" type="time" required /></div>
+            </div>
+            <div class="form-group"><label for="bf-num">N° de vol ou de train (facultatif)</label><input id="bf-num" name="num" type="text" autocomplete="off" /></div>
+            <div class="form-row">
+              <div class="form-group"><label for="bf-pax">Passagers</label>
+                <select id="bf-pax" name="pax"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+              </div>
+              <div class="form-group"><label for="bf-bag">Bagages</label>
+                <select id="bf-bag" name="bag"><option>Aucun</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
+              </div>
+            </div>
+            <div class="form-group"><label for="bf-msg">Précisions (siège bébé, étape…)</label><textarea id="bf-msg" name="msg"></textarea></div>
+            <p class="form-error" id="bookingError" role="alert" hidden></p>
+            <button type="submit" class="form-submit">Envoyer ma demande sur WhatsApp</button>
+            <p class="form-note">Réservation au minimum 30 minutes avant le départ.</p>
+          </form>
+        </div>
+        <div class="booking-alt reveal"><span>Vous préférez nous parler ?</span> <a href="tel:+33658500439" class="btn-ghost">Appeler le 06 58 50 04 39</a> <a href="https://wa.me/33658500439" target="_blank" rel="noopener" class="btn-ghost">WhatsApp</a></div>
       </div>
     </section>
     <footer>

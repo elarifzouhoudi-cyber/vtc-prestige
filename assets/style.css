@@ -1503,3 +1503,9 @@
       .nav.scrolled { padding-left: 1rem; padding-right: .7rem; }
     }
     @media (max-width: 340px) { .nav-logo-icon { display: none; } }
+
+    #reservation { scroll-margin-top: 90px; }
+    .booking-section { padding-top: 2rem; }
+    .booking-section .form-card { max-width: 860px; margin-left: auto; margin-right: auto; }
+    .booking-alt { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; margin-top: 2rem; color: var(--gray-2); font-size: .95rem; }
+    .booking-alt span { flex-basis: 100%; text-align: center; }
