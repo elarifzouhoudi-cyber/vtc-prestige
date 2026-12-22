@@ -1533,3 +1533,6 @@
       .form-group input[type=date], .form-group input[type=time] { padding-left: .7rem; padding-right: .5rem; }
       .form-more summary { font-size: .92rem; padding: 1rem .8rem; }
     }
+    .lang-link { display: inline-flex; align-items: center; gap: .4rem; }
+    .lang-link .flag { width: 20px; height: 14px; border-radius: 2px; flex: none; }
+    @media (max-width: 400px) { .lang-link .flag { width: 18px; height: 12px; } }
