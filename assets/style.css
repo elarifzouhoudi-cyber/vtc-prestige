@@ -11,8 +11,8 @@
       --gold-dim:   #1e40af;
       --white:      #ffffff;
       --gray-1:     #e0e0e0;
-      --gray-2:     #a0a0a8;
-      --gray-3:     #505060;
+      --gray-2:     #b8bdca;
+      --gray-3:     #949bb0;
       --font-serif: 'Space Grotesk', 'Inter', system-ui, sans-serif;
       --font-sans:  'Inter', system-ui, sans-serif;
       --transition: .35s cubic-bezier(.4,0,.2,1);
@@ -943,7 +943,7 @@
       font-size: .7rem;
       letter-spacing: .25em;
       text-transform: uppercase;
-      color: var(--gold-dim);
+      color: #7fb0ff;
       margin-bottom: 1.4rem;
     }
     .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: .65rem; }
@@ -966,7 +966,7 @@
       font-size: .78rem;
       color: var(--gray-3);
     }
-    .footer-copy span { color: var(--gold-dim); }
+    .footer-copy span { color: #7fb0ff; }
 
     /* ─── REVEAL ANIMATIONS ──────────────────────────────── */
     .reveal {
@@ -1244,7 +1244,7 @@
     }
     .zone-dist {
       font-size: .75rem;
-      color: var(--gold-dim);
+      color: #7fb0ff;
       letter-spacing: .1em;
     }
     .zone-desc {
@@ -1486,3 +1486,9 @@
       .nav { padding-left: 1.2rem; padding-right: 1.2rem; }
       .nav-logo { font-size: 1.05rem; gap: .45rem; letter-spacing: .03em; }
     }
+
+    .faq-list.solo { max-width: 820px; margin-top: 1.5rem; }
+    .link-grid { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.4rem; }
+    .link-grid a { color: var(--gold-light); text-decoration: none; border: 1px solid rgba(127,176,255,.35); border-radius: 999px; padding: .65rem 1.2rem; font-size: .9rem; }
+    .link-grid a:hover { border-color: var(--gold); }
+    .form-error { color: #ffb4b4; font-size: .9rem; margin-top: 1rem; }

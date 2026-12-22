@@ -173,6 +173,14 @@
     function handleBooking(e) {
       e.preventDefault();
       const f = e.target, v = n => f.elements[n].value.trim();
+      const err = document.getElementById('bookingError');
+      const when = new Date(v('date') + 'T' + v('heure'));
+      if (when.getTime() < Date.now() + 30 * 60000) {
+        err.textContent = "Choisissez un départ dans 30 minutes au minimum. Pour une demande urgente, appelez le 06 58 50 04 39.";
+        err.hidden = false;
+        return;
+      }
+      err.hidden = true;
       const d = v('date') ? v('date').split('-').reverse().join('/') : '';
       const lines = [
         'Bonjour, je souhaite réserver une course :',
@@ -184,6 +192,7 @@
         '• Date et heure : ' + d + ' à ' + v('heure'),
         '• Passagers : ' + v('pax') + ' — Bagages : ' + v('bag')
       ];
+      if (v('num')) lines.push('• N° de vol ou de train : ' + v('num'));
       if (v('msg')) lines.push('• Précisions : ' + v('msg'));
       window.open('https://wa.me/33658500439?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
     }
@@ -300,6 +309,8 @@
       initLenis();
       initMagnetic();
       focusRefresh();
+      const bd = document.getElementById('bf-date');
+      if (bd) { const n = new Date(); bd.min = new Date(n - n.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
       /* anciens liens du type /#tarifs -> nouvelles adresses */
       const legacyRoutes = {"accueil": "/", "apropos": "/a-propos", "services": "/services", "flotte": "/flotte", "contact": "/contact", "zones": "/zones-desservies", "aeroport": "/transfert-aeroport-marseille", "gare": "/transfert-gare-saint-charles-marseille", "tarifs": "/tarifs", "mentions": "/mentions-legales"};
       const h = location.hash.slice(1);
