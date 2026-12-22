@@ -1554,3 +1554,5 @@
     .whatsapp-float { transition: transform var(--transition), box-shadow var(--transition), opacity .3s ease; }
     body.form-active .whatsapp-float, body.form-active .call-float { opacity: 0; pointer-events: none; transform: scale(.6); }
     @media (prefers-reduced-motion: reduce) { .call-float::before, .call-float::after, .call-float svg { animation: none; } }
+
+    #vehicule { scroll-margin-top: 0; }

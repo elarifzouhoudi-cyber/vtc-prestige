@@ -327,7 +327,7 @@
       if (h && legacyRoutes[h] && legacyRoutes[h] !== location.pathname && h !== 'reservation') { location.replace(legacyRoutes[h]); return; }
       initCursor();
       document.querySelector('.nav-logo').addEventListener('click', closeMenu);
-      document.querySelectorAll('.menu-nav-list a[href*="#reservation"]').forEach(l => l.addEventListener('click', closeMenu));
+      document.querySelectorAll('.menu-nav-list a[href*="#"]').forEach(l => l.addEventListener('click', closeMenu));
     });
 
 /* ── Boutons ronds masqués pendant la saisie d'un formulaire ── */
