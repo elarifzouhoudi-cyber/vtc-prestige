@@ -32,5 +32,57 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/a-propos",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/flotte",
+      "destination": "/#vehicule",
+      "permanent": true
+    },
+    {
+      "source": "/tarifs",
+      "destination": "/#tarifs",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/#reservation",
+      "permanent": true
+    },
+    {
+      "source": "/zones-desservies",
+      "destination": "/vtc-longue-distance-marseille",
+      "permanent": true
+    },
+    {
+      "source": "/vtc-aix-en-provence-aeroport-marseille",
+      "destination": "/transfert-aeroport-marseille",
+      "permanent": true
+    },
+    {
+      "source": "/vtc-marseille-aix-en-provence",
+      "destination": "/vtc-longue-distance-marseille",
+      "permanent": true
+    },
+    {
+      "source": "/vtc-marseille-cassis-calanques",
+      "destination": "/vtc-longue-distance-marseille",
+      "permanent": true
+    },
+    {
+      "source": "/vtc-marseille-nice-monaco",
+      "destination": "/vtc-longue-distance-marseille",
+      "permanent": true
+    }
   ]
 }
